@@ -3572,7 +3572,7 @@ function reviveNow(at){
 // ================== BESTENLISTE (Top 50: Weite / Trickpunkte / Insgesamt) ==================
 // LB_URL = Adresse deiner Firebase Realtime Database (z. B. 'https://NAME-default-rtdb.europe-west1.firebasedatabase.app').
 // Leer lassen = nur lokale Liste auf diesem Geraet.
-const LB_URL='';
+const LB_URL='https://powder-drift-default-rtdb.europe-west1.firebasedatabase.app';
 const LB_N=50;
 let lbUid=store.get('jang_uid');if(!lbUid){lbUid='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);store.set('jang_uid',lbUid);}
 let lbMine={m:0,t:0,s:0};try{Object.assign(lbMine,JSON.parse(store.get('jang_lbmine')||'{}'));}catch(e){}
